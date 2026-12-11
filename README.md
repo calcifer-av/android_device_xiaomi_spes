@@ -19,3 +19,43 @@ Display | 1080 x 2400 pixels, 6.43 inches (~409 ppi pixel density)
 Camera | Main 50 MP f/1.8, ultrawide lens, macro lens, depth lens, LED flash
 
 ## Device picture ![Redmi Note 11](https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1666350199.33692514.png "Redmi Note 11")
+
+## MistOS 17.0 (Android 17)
+
+Maintained by **Aldrin Vega** ([@aldrinvega](https://github.com/aldrinvega)).
+
+### Local manifest
+
+Sync [Project Mist OS](https://github.com/Project-Mist-OS/manifest) branch `17.0`, then save this as `.repo/local_manifests/spes.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- vanilla build: GMS not needed -->
+  <remove-project path="vendor/gms" />
+
+  <remote name="aldrin" fetch="https://github.com/aldrinvega" />
+
+  <project path="device/xiaomi/spes"        name="android_device_xiaomi_spes"        remote="aldrin" revision="17.0" />
+  <project path="vendor/xiaomi/spes"        name="android_vendor_xiaomi_spes"        remote="aldrin" revision="17.0" />
+  <project path="hardware/xiaomi"           name="android_hardware_xiaomi"           remote="aldrin" revision="17.0" />
+  <project path="kernel/xiaomi/spes"        name="android_kernel_xiaomi_spes"        remote="aldrin" revision="17.0" sync-s="true" />
+  <project path="packages/apps/XiaomiParts" name="android_packages_apps_XiaomiParts" remote="aldrin" revision="17.0" />
+</manifest>
+```
+
+### Build
+
+```bash
+repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc)
+. build/envsetup.sh
+mistify spes userdebug
+mist b
+```
+
+## Credits
+
+- [Shaddowalker-26](https://github.com/Shaddowalker-26): device, vendor and hardware trees, XiaomiParts
+- [knyplaygrnd](https://github.com/knyplaygrnd): kernel source
+- [tiann/KernelSU](https://github.com/tiann/KernelSU): KernelSU
+- [Project Mist OS](https://github.com/Project-Mist-OS), [LineageOS](https://github.com/LineageOS) and AOSP
