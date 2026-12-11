@@ -36,3 +36,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Redmi/spes_global/spes:13/TKQ1.221114.001/V816.0.11.0.TGKMIXM:user/release-keys \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
+
+# MistOS
+MISTOS_MAINTAINER := "Aldrin Vega"
+WITH_GMS := false
+TARGET_ENABLE_BLUR := true
