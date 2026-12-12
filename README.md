@@ -55,6 +55,16 @@ mistify spes userdebug
 mist b
 ```
 
+### Install
+
+See the [flashing guide](FLASHING.md). Downloads are on the [Releases](https://github.com/calcifer-av/android_device_xiaomi_spes/releases) page.
+
+### Screenshots
+
+| Home | Mistify | Mistify | System info |
+|---|---|---|---|
+| ![](screenshots/01-home-screen.png) | ![](screenshots/02-mistify.png) | ![](screenshots/03-mistify-2.png) | ![](screenshots/04-system-info.png) |
+
 ## Credits
 
 - [Shaddowalker-26](https://github.com/Shaddowalker-26): device, vendor and hardware trees, XiaomiParts
