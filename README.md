@@ -22,7 +22,9 @@ Camera | Main 50 MP f/1.8, ultrawide lens, macro lens, depth lens, LED flash
 
 ## MistOS 17.0 (Android 17)
 
-Maintained by **Aldrin Vega** ([@aldrinvega](https://github.com/aldrinvega)).
+Maintained by **Aldrin Vega** ([@calcifer-av](https://github.com/calcifer-av)).
+
+Kernel: 4.19 with SukiSU Nova (built-in root, manual hooks), NoMount and Droidspaces support.
 
 ### Local manifest
 
@@ -34,13 +36,13 @@ Sync [Project Mist OS](https://github.com/Project-Mist-OS/manifest) branch `17.0
   <!-- vanilla build: GMS not needed -->
   <remove-project path="vendor/gms" />
 
-  <remote name="aldrin" fetch="https://github.com/aldrinvega" />
+  <remote name="calcifer" fetch="https://github.com/calcifer-av" />
 
-  <project path="device/xiaomi/spes"        name="android_device_xiaomi_spes"        remote="aldrin" revision="17.0" />
-  <project path="vendor/xiaomi/spes"        name="android_vendor_xiaomi_spes"        remote="aldrin" revision="17.0" />
-  <project path="hardware/xiaomi"           name="android_hardware_xiaomi"           remote="aldrin" revision="17.0" />
-  <project path="kernel/xiaomi/spes"        name="android_kernel_xiaomi_spes"        remote="aldrin" revision="17.0" sync-s="true" />
-  <project path="packages/apps/XiaomiParts" name="android_packages_apps_XiaomiParts" remote="aldrin" revision="17.0" />
+  <project path="device/xiaomi/spes"        name="android_device_xiaomi_spes"        remote="calcifer" revision="17.0" />
+  <project path="vendor/xiaomi/spes"        name="android_vendor_xiaomi_spes"        remote="calcifer" revision="17.0" />
+  <project path="hardware/xiaomi"           name="android_hardware_xiaomi"           remote="calcifer" revision="17.0" />
+  <project path="kernel/xiaomi/spes"        name="android_kernel_xiaomi_spes"        remote="calcifer" revision="17.0-next" />
+  <project path="packages/apps/XiaomiParts" name="android_packages_apps_XiaomiParts" remote="calcifer" revision="17.0" />
 </manifest>
 ```
 
@@ -56,6 +58,8 @@ mist b
 ## Credits
 
 - [Shaddowalker-26](https://github.com/Shaddowalker-26): device, vendor and hardware trees, XiaomiParts
-- [knyplaygrnd](https://github.com/knyplaygrnd): kernel source
-- [tiann/KernelSU](https://github.com/tiann/KernelSU): KernelSU
+- [Shaddowalker-26](https://github.com/Shaddowalker-26) and [knyplaygrnd](https://github.com/knyplaygrnd): kernel source
+- [SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova): SukiSU Nova
+- [Sa-Sajjad](https://github.com/Sa-Sajjad): NoMount and manual hooks
+- [ravindu644](https://github.com/ravindu644): Droidspaces
 - [Project Mist OS](https://github.com/Project-Mist-OS), [LineageOS](https://github.com/LineageOS) and AOSP
