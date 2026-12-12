@@ -38,6 +38,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 
 # MistOS
-MISTOS_MAINTAINER := "Aldrin Vega"
+MISTOS_MAINTAINER := calcifer-av
 WITH_GMS := false
 TARGET_ENABLE_BLUR := true
